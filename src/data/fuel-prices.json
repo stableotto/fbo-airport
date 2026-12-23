@@ -5761,7 +5761,7 @@
         "priceDate": "17-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLAL": {
     "name": "Lakeland Linder International Airport",
@@ -5770,21 +5770,21 @@
     "fbos": [
       {
         "name": "Aero Center Lakeland",
-        "jetA": 7.32,
-        "hundredLL": 7.48,
-        "jetASelfServe": 5.98,
+        "jetA": 7.17,
+        "hundredLL": 7.15,
+        "jetASelfServe": 5.65,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       },
       {
         "name": "Aero Center East (Formerly Sheltair)",
-        "jetA": 7.32,
-        "hundredLL": 7.48,
-        "jetASelfServe": 5.98,
+        "jetA": 7.17,
+        "hundredLL": 7.15,
+        "jetASelfServe": 5.65,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       },
       {
         "name": "Fixed Wing Aviation Maintenance",
@@ -5805,7 +5805,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLAN": {
     "name": "Capital Region International Airport",
@@ -5814,12 +5814,12 @@
     "fbos": [
       {
         "name": "Avflight Lansing",
-        "jetA": 8.61,
+        "jetA": 8.26,
         "hundredLL": 7.89,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "08-Dec-2026"
+        "priceDate": "22-Dec-2026"
       },
       {
         "name": "Olds Forge Flyers",
@@ -5831,7 +5831,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLAR": {
     "name": "Laramie Regional Airport",
@@ -5848,7 +5848,7 @@
         "priceDate": "09-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLAS": {
     "name": "Harry Reid International Airport",
@@ -5857,21 +5857,21 @@
     "fbos": [
       {
         "name": "Atlantic Aviation",
-        "jetA": 9.91,
+        "jetA": 9.53,
         "hundredLL": 9.89,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "18-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "Signature Aviation",
-        "jetA": 10.96,
+        "jetA": 10.24,
         "hundredLL": 9.89,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "Silver State Jet Services, LLC",
@@ -5883,7 +5883,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLAW": {
     "name": "Lawton-Fort Sill Regional Airport",
@@ -5900,7 +5900,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLBE": {
     "name": "Arnold Palmer Regional Airport",
@@ -5918,7 +5918,7 @@
       },
       {
         "name": "L.J. Aviation",
-        "jetA": 5.82,
+        "jetA": 5.61,
         "hundredLL": null,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
@@ -5926,7 +5926,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLBF": {
     "name": "North Platte Regional Airport/Lee Bird Field",
@@ -5935,7 +5935,7 @@
     "fbos": [
       {
         "name": "Trego/Dugan Aviation",
-        "jetA": 7.15,
+        "jetA": 6.9,
         "hundredLL": 5.99,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
@@ -5943,7 +5943,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLBT": {
     "name": "Lumberton Regional Airport",
@@ -5960,7 +5960,7 @@
         "priceDate": "16-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLCK": {
     "name": "Rickenbacker International Airport",
@@ -5986,7 +5986,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLEB": {
     "name": "Lebanon Municipal Airport",
@@ -5996,11 +5996,11 @@
       {
         "name": "Granite Air Center, LLC",
         "jetA": 10,
-        "hundredLL": 9.5,
+        "hundredLL": 9.4,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "16-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "Transportopia LLC",
@@ -6012,7 +6012,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLEE": {
     "name": "Leesburg International Airport",
@@ -6021,7 +6021,7 @@
     "fbos": [
       {
         "name": "Sunair Aviation, Inc.",
-        "jetA": 7.65,
+        "jetA": 6.92,
         "hundredLL": 6.38,
         "jetASelfServe": 5.99,
         "hundredLLSelfServe": null,
@@ -6038,7 +6038,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLEX": {
     "name": "Blue Grass Airport",
@@ -6047,21 +6047,21 @@
     "fbos": [
       {
         "name": "Signature Aviation",
-        "jetA": 9.06,
+        "jetA": 8.8,
         "hundredLL": 6.21,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "WestLEX",
-        "jetA": 7.08,
+        "jetA": 6.39,
         "hundredLL": null,
-        "jetASelfServe": 6.58,
+        "jetASelfServe": 5.89,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "16-Dec-2026"
+        "priceDate": "22-Dec-2026"
       },
       {
         "name": "Thoroughbred Aviation Maintenance",
@@ -6073,7 +6073,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLFK": {
     "name": "Angelina County Airport",
@@ -6090,7 +6090,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLFT": {
     "name": "Lafayette Regional Airport/Paul Fournet Field",
@@ -6099,15 +6099,15 @@
     "fbos": [
       {
         "name": "Signature Aviation",
-        "jetA": 8.54,
+        "jetA": 8.17,
         "hundredLL": 9.98,
         "jetASelfServe": 6.79,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLGA": {
     "name": "LaGuardia Airport",
@@ -6116,15 +6116,15 @@
     "fbos": [
       {
         "name": "Modern Aviation",
-        "jetA": 11.2,
-        "hundredLL": 10.63,
+        "jetA": 10.98,
+        "hundredLL": 10.54,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLGB": {
     "name": "Long Beach Airport (Daugherty Field)",
@@ -6138,19 +6138,19 @@
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "18-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "Signature Aviation",
-        "jetA": 9.47,
+        "jetA": 8.72,
         "hundredLL": 9.85,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLGU": {
     "name": "Logan-Cache Airport",
@@ -6160,14 +6160,14 @@
       {
         "name": "Leading Edge Aviation",
         "jetA": 7.8,
-        "hundredLL": 6.85,
+        "hundredLL": 6.79,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLIT": {
     "name": "Bill and Hillary Clinton National Airport/Adams Field",
@@ -6176,24 +6176,24 @@
     "fbos": [
       {
         "name": "Atlantic Aviation",
-        "jetA": 9.11,
+        "jetA": 8.72,
         "hundredLL": 9.56,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "18-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "Signature Aviation",
-        "jetA": 9.1,
+        "jetA": 8.71,
         "hundredLL": 9.66,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLLQ": {
     "name": "Monticello Municipal Airport/Ellis Field",
@@ -6210,7 +6210,7 @@
         "priceDate": "17-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLMT": {
     "name": "Crater Lake/Klamath Regional Airport",
@@ -6219,7 +6219,7 @@
     "fbos": [
       {
         "name": "Century Aviation Services",
-        "jetA": 6.19,
+        "jetA": 5.61,
         "hundredLL": 6.65,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
@@ -6236,7 +6236,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLND": {
     "name": "Hunt Field Airport",
@@ -6253,7 +6253,7 @@
         "priceDate": "24-Nov-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLNK": {
     "name": "Lincoln Airport",
@@ -6271,15 +6271,15 @@
       },
       {
         "name": "Atlantic Aviation",
-        "jetA": 8.79,
+        "jetA": 8.66,
         "hundredLL": 8.41,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "18-Dec-2026"
+        "priceDate": "23-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLNS": {
     "name": "Lancaster Airport",
@@ -6288,12 +6288,12 @@
     "fbos": [
       {
         "name": "Alliance Aviation",
-        "jetA": 7.64,
+        "jetA": 7.49,
         "hundredLL": 7.21,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "flyADVANCED | Lancaster",
@@ -6305,7 +6305,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLOL": {
     "name": "Derby Field Airport",
@@ -6322,7 +6322,7 @@
         "priceDate": "15-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLOU": {
     "name": "Bowman Field Airport",
@@ -6348,7 +6348,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLOZ": {
     "name": "London (Corbin) Magee Airport",
@@ -6365,7 +6365,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLRD": {
     "name": "Laredo International Airport",
@@ -6374,24 +6374,24 @@
     "fbos": [
       {
         "name": "Freeman Jet Center - Laredo, TX",
-        "jetA": 6.61,
+        "jetA": 6.45,
         "hundredLL": 7.85,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       },
       {
         "name": "Signature Aviation",
-        "jetA": 6.99,
+        "jetA": 6.62,
         "hundredLL": 7.98,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLRU": {
     "name": "Las Cruces International Airport",
@@ -6405,7 +6405,7 @@
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Nov-2026"
+        "priceDate": "18-Dec-2026"
       },
       {
         "name": "Frost Aviation Services, Inc.",
@@ -6426,7 +6426,7 @@
         "priceDate": "14-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLSE": {
     "name": "La Crosse Regional Airport",
@@ -6435,15 +6435,15 @@
     "fbos": [
       {
         "name": "Colgan Air Services",
-        "jetA": 7.22,
-        "hundredLL": 6.97,
+        "jetA": 6.35,
+        "hundredLL": 7.02,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "21-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLUK": {
     "name": "Cincinnati Municipal Airport/Lunken Field",
@@ -6452,7 +6452,7 @@
     "fbos": [
       {
         "name": "Waypoint Aviation",
-        "jetA": 6.67,
+        "jetA": 6.5,
         "hundredLL": 8.2,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
@@ -6461,15 +6461,15 @@
       },
       {
         "name": "Signature Aviation",
-        "jetA": 7.22,
+        "jetA": 6.83,
         "hundredLL": 8.83,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLWM": {
     "name": "Lawrence Municipal Airport",
@@ -6513,7 +6513,7 @@
         "priceDate": "09-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLWT": {
     "name": "Lewistown Municipal Airport",
@@ -6530,7 +6530,7 @@
         "priceDate": "09-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLYH": {
     "name": "Lynchburg Regional Airport/Preston Glenn Field",
@@ -6565,7 +6565,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMAF": {
     "name": "Midland International Air and Space Port Airport",
@@ -6574,12 +6574,12 @@
     "fbos": [
       {
         "name": "Signature Aviation",
-        "jetA": 7.57,
+        "jetA": 7.2,
         "hundredLL": 8.5,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "DV Aviation LLC.",
@@ -6591,7 +6591,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMBG": {
     "name": "Mobridge Municipal Airport",
@@ -6608,7 +6608,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMBS": {
     "name": "MBS International Airport",
@@ -6617,15 +6617,15 @@
     "fbos": [
       {
         "name": "Avflight Saginaw",
-        "jetA": 8.44,
+        "jetA": 8.3,
         "hundredLL": 7.89,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMCB": {
     "name": "Mc Comb (Pike County) Airport/John E Lewis Field",
@@ -6642,7 +6642,7 @@
         "priceDate": "15-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMCC": {
     "name": "Mc Clellan Airfield",
@@ -6656,7 +6656,7 @@
         "jetASelfServe": 6.69,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       },
       {
         "name": "no comments",
@@ -6668,7 +6668,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMCI": {
     "name": "Kansas City International Airport",
@@ -6682,10 +6682,10 @@
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMCW": {
     "name": "Mason City Municipal Airport",
@@ -6694,15 +6694,15 @@
     "fbos": [
       {
         "name": "North Iowa Air Service",
-        "jetA": 6.1,
+        "jetA": 6.4,
         "hundredLL": 6.35,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "16-Dec-2026"
+        "priceDate": "22-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMDH": {
     "name": "Southern Illinois Airport",
@@ -6711,7 +6711,7 @@
     "fbos": [
       {
         "name": "Flightline",
-        "jetA": 8.54,
+        "jetA": 7.94,
         "hundredLL": 6.9,
         "jetASelfServe": 6.47,
         "hundredLLSelfServe": null,
@@ -6719,7 +6719,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMDW": {
     "name": "Chicago Midway International Airport",
@@ -6728,21 +6728,21 @@
     "fbos": [
       {
         "name": "Atlantic Aviation",
-        "jetA": 10.38,
+        "jetA": 9.99,
         "hundredLL": 8.47,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "18-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "Signature Aviation",
-        "jetA": 9.74,
+        "jetA": 9.08,
         "hundredLL": 10.19,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "Prime Appearance",
@@ -6763,7 +6763,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMEI": {
     "name": "Key Field Airport",
@@ -6780,7 +6780,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMEM": {
     "name": "Frederick W Smith International/Memphis Airport",
@@ -6789,7 +6789,7 @@
     "fbos": [
       {
         "name": "Wilson Air Center",
-        "jetA": 7.5,
+        "jetA": 7.25,
         "hundredLL": 7.1,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
@@ -6798,15 +6798,15 @@
       },
       {
         "name": "Signature Aviation",
-        "jetA": 7.52,
+        "jetA": 7.14,
         "hundredLL": 7.12,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMER": {
     "name": "Castle Airport",
@@ -6823,7 +6823,7 @@
         "priceDate": "17-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMFD": {
     "name": "Mansfield Lahm Regional Airport",
@@ -6857,7 +6857,7 @@
         "priceDate": "10-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMGM": {
     "name": "Montgomery Regional Airport (Dannelly Field)",
@@ -6883,7 +6883,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMGW": {
     "name": "Morgantown Municipal Airport/Walter L Bill Hart Field",
@@ -6892,8 +6892,8 @@
     "fbos": [
       {
         "name": "Morgantown Municipal Airport & FBO",
-        "jetA": 7.79,
-        "hundredLL": 7.65,
+        "jetA": 7.59,
+        "hundredLL": 7.29,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
@@ -6909,7 +6909,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMHR": {
     "name": "Sacramento Mather Airport",
@@ -6918,21 +6918,21 @@
     "fbos": [
       {
         "name": "Modern Aviation Mather",
-        "jetA": 7.9,
-        "hundredLL": 7.27,
+        "jetA": 7.84,
+        "hundredLL": 7.28,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "22-Dec-2026"
       },
       {
         "name": "Mather Jet Center",
-        "jetA": 7.9,
+        "jetA": 7.84,
         "hundredLL": 7.27,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "09-Dec-2026"
+        "priceDate": "22-Dec-2026"
       },
       {
         "name": "no comments",
@@ -6953,7 +6953,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMIA": {
     "name": "Miami International Airport",
@@ -6962,12 +6962,12 @@
     "fbos": [
       {
         "name": "Signature Aviation",
-        "jetA": 10.93,
+        "jetA": 10.56,
         "hundredLL": 10.7,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "Prime Appearance",
@@ -6979,7 +6979,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMIE": {
     "name": "Delaware County Regional Airport",
@@ -7005,7 +7005,7 @@
         "priceDate": "10-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMIV": {
     "name": "Millville Municipal Airport",
@@ -7022,7 +7022,7 @@
         "priceDate": "16-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMKC": {
     "name": "Kansas City Downtown Airport-Wheeler Field",
@@ -7036,7 +7036,7 @@
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "18-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "Signature Aviation",
@@ -7045,7 +7045,7 @@
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "City of Kansas City",
@@ -7057,7 +7057,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMKL": {
     "name": "Jackson Regional Airport",
@@ -7066,15 +7066,15 @@
     "fbos": [
       {
         "name": "Jackson Regional FBO",
-        "jetA": 6.56,
-        "hundredLL": 6.37,
-        "jetASelfServe": 5.56,
-        "hundredLLSelfServe": 5.85,
+        "jetA": 6.4,
+        "hundredLL": 6.29,
+        "jetASelfServe": 5.4,
+        "hundredLLSelfServe": 5.77,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMLB": {
     "name": "Melbourne Orlando International Airport",
@@ -7083,12 +7083,12 @@
     "fbos": [
       {
         "name": "Sheltair",
-        "jetA": 6.95,
-        "hundredLL": 7.1,
+        "jetA": 6.8,
+        "hundredLL": 7.01,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       },
       {
         "name": "Florida Tech Aviation",
@@ -7100,7 +7100,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMLC": {
     "name": "Mc Alester Regional Airport",
@@ -7109,15 +7109,15 @@
     "fbos": [
       {
         "name": "McAlester Regional Airport",
-        "jetA": 7.5,
+        "jetA": 6.15,
         "hundredLL": 6.75,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "18-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMLS": {
     "name": "Frank Wiley Field Airport",
@@ -7134,7 +7134,7 @@
         "priceDate": "08-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMOD": {
     "name": "Modesto City-County Airport-Harry Sham Field",
@@ -7143,7 +7143,7 @@
     "fbos": [
       {
         "name": "Modesto Jet Center",
-        "jetA": 8.48,
+        "jetA": 8.13,
         "hundredLL": 7.65,
         "jetASelfServe": 6.69,
         "hundredLLSelfServe": null,
@@ -7151,7 +7151,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMOT": {
     "name": "Minot International Airport",
@@ -7165,10 +7165,10 @@
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMQY": {
     "name": "Smyrna Airport",
@@ -7187,7 +7187,7 @@
       {
         "name": "Azure Flight Support",
         "jetA": 7.45,
-        "hundredLL": 8.05,
+        "hundredLL": 7.95,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
@@ -7203,7 +7203,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMRB": {
     "name": "Eastern WV Regional Airport/Shepherd Field",
@@ -7217,7 +7217,7 @@
         "jetASelfServe": 7.39,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "21-Dec-2026"
       },
       {
         "name": "Columbia Air Services",
@@ -7238,7 +7238,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMRY": {
     "name": "Monterey Regional Airport",
@@ -7264,7 +7264,7 @@
         "priceDate": "17-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMSN": {
     "name": "Dane County Regional Airport-Truax Field",
@@ -7273,15 +7273,15 @@
     "fbos": [
       {
         "name": "Wisconsin Aviation-Madison",
-        "jetA": 6.74,
-        "hundredLL": 6.99,
+        "jetA": 6.49,
+        "hundredLL": 6.79,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "09-Dec-2026"
+        "priceDate": "17-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMSO": {
     "name": "Missoula Montana Airport",
@@ -7299,12 +7299,12 @@
       },
       {
         "name": "Northstar Jet FBO",
-        "jetA": 6.7,
+        "jetA": 6.35,
         "hundredLL": 7.11,
         "jetASelfServe": 6.79,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       },
       {
         "name": "Blackfoot Aviation",
@@ -7316,7 +7316,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMSP": {
     "name": "Minneapolis-St Paul International/Wold-Chamberlain Airport",
@@ -7325,15 +7325,15 @@
     "fbos": [
       {
         "name": "Signature Aviation",
-        "jetA": 9.72,
+        "jetA": 9.36,
         "hundredLL": 7.4,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMSY": {
     "name": "Louis Armstrong New Orleans International Airport",
@@ -7342,12 +7342,12 @@
     "fbos": [
       {
         "name": "Atlantic Aviation",
-        "jetA": 9.27,
+        "jetA": 8.9,
         "hundredLL": 9.84,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "18-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "no comments",
@@ -7360,12 +7360,12 @@
       },
       {
         "name": "Signature Aviation",
-        "jetA": 9.28,
+        "jetA": 8.9,
         "hundredLL": 8.5,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "no comments",
@@ -7377,7 +7377,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMTJ": {
     "name": "Montrose Regional Airport",
@@ -7386,12 +7386,12 @@
     "fbos": [
       {
         "name": "Atlantic Aviation",
-        "jetA": 10.51,
+        "jetA": 10.29,
         "hundredLL": 7.8,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "18-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "Hampton Inn Montrose",
@@ -7403,7 +7403,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMWA": {
     "name": "Veterans Airport of Southern Illinois",
@@ -7420,7 +7420,7 @@
         "priceDate": "17-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMWL": {
     "name": "Mineral Wells Regional Airport",
@@ -7429,15 +7429,15 @@
     "fbos": [
       {
         "name": "City of Mineral Wells (FBO)",
-        "jetA": 7.58,
-        "hundredLL": 7.21,
-        "jetASelfServe": 7.12,
+        "jetA": 6.41,
+        "hundredLL": 6.52,
+        "jetASelfServe": 6.43,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMYL": {
     "name": "Mc Call Municipal Airport",
@@ -7454,7 +7454,7 @@
         "priceDate": "10-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMYR": {
     "name": "Myrtle Beach International Airport",
@@ -7463,9 +7463,9 @@
     "fbos": [
       {
         "name": "Beach Aviation Services",
-        "jetA": 6.28,
-        "hundredLL": 6.46,
-        "jetASelfServe": 6.19,
+        "jetA": 6.11,
+        "hundredLL": 6.36,
+        "jetASelfServe": 6.09,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
         "priceDate": null
@@ -7480,7 +7480,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KNEW": {
     "name": "Lakefront Airport",
@@ -7516,12 +7516,12 @@
       },
       {
         "name": "Signature Aviation",
-        "jetA": 7.14,
+        "jetA": 6.76,
         "hundredLL": 8.5,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "New Orleans Aerial Tours & Flight Training LLC",
@@ -7542,7 +7542,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KNUQ": {
     "name": "Moffett Federal Airfield",
@@ -7559,7 +7559,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KOAJ": {
     "name": "Albert J Ellis Airport",
@@ -7568,15 +7568,15 @@
     "fbos": [
       {
         "name": "Skyport Aviation",
-        "jetA": 7.5,
+        "jetA": 7,
         "hundredLL": 6.75,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "08-Dec-2026"
+        "priceDate": "22-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KOGD": {
     "name": "Ogden-Hinckley Airport",
@@ -7602,7 +7602,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KOGS": {
     "name": "Ogdensburg International Airport",
@@ -7619,7 +7619,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KOKB": {
     "name": "Bob Maxwell Memorial Airfield",
@@ -7636,7 +7636,7 @@
         "priceDate": "17-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KOKC": {
     "name": "OKC Will Rogers International Airport",
@@ -7645,12 +7645,12 @@
     "fbos": [
       {
         "name": "AAR Aircraft Services-Oklahoma",
-        "jetA": 6.71,
+        "jetA": 6.51,
         "hundredLL": 7.3,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       },
       {
         "name": "Atlantic Aviation",
@@ -7659,10 +7659,10 @@
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "18-Dec-2026"
+        "priceDate": "23-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KOLM": {
     "name": "Olympia Regional Airport",
@@ -7697,7 +7697,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KOLS": {
     "name": "Nogales International Airport",
@@ -7714,7 +7714,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KOMA": {
     "name": "Eppley Airfield",
@@ -7723,12 +7723,12 @@
     "fbos": [
       {
         "name": "Atlantic Aviation",
-        "jetA": 9.06,
+        "jetA": 8.92,
         "hundredLL": 7.99,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "18-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "Signature Aviation",
@@ -7737,10 +7737,10 @@
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KONO": {
     "name": "Ontario Municipal Airport",
@@ -7757,7 +7757,7 @@
         "priceDate": "26-Oct-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KONP": {
     "name": "Newport Municipal Airport",
@@ -7774,7 +7774,7 @@
         "priceDate": "11-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KORD": {
     "name": "Chicago O'Hare International Airport",
@@ -7783,15 +7783,15 @@
     "fbos": [
       {
         "name": "Signature Aviation",
-        "jetA": 9.97,
+        "jetA": 9.31,
         "hundredLL": 9.58,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KORF": {
     "name": "Norfolk International Airport",
@@ -7800,15 +7800,15 @@
     "fbos": [
       {
         "name": "Signature Aviation",
-        "jetA": 7.98,
+        "jetA": 7.62,
         "hundredLL": 7.45,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KORH": {
     "name": "Worcester Regional Airport",
@@ -7822,10 +7822,10 @@
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "18-Dec-2026"
+        "priceDate": "23-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KORL": {
     "name": "Orlando Executive Airport",
@@ -7834,21 +7834,21 @@
     "fbos": [
       {
         "name": "Sheltair",
-        "jetA": 7.51,
-        "hundredLL": 8.74,
-        "jetASelfServe": 7.74,
+        "jetA": 7.36,
+        "hundredLL": 8.65,
+        "jetASelfServe": 7.65,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "16-Dec-2026"
+        "priceDate": "22-Dec-2026"
       },
       {
         "name": "Atlantic Aviation ORL",
-        "jetA": 8.98,
-        "hundredLL": 8.56,
+        "jetA": 8.6,
+        "hundredLL": 8.47,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "18-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "no comments",
@@ -7860,7 +7860,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KOSH": {
     "name": "Wittman Regional Airport",
@@ -7877,7 +7877,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KOSU": {
     "name": "Ohio State University Airport",
@@ -7886,15 +7886,15 @@
     "fbos": [
       {
         "name": "The Ohio State University Airport",
-        "jetA": 6.8,
-        "hundredLL": 7.55,
+        "jetA": 6.65,
+        "hundredLL": 7.47,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KOTH": {
     "name": "Southwest Oregon Regional Airport",
@@ -7911,7 +7911,7 @@
         "priceDate": "08-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KOWB": {
     "name": "Owensboro/Daviess County Regional Airport",
@@ -7937,7 +7937,7 @@
         "priceDate": "01-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KOWD": {
     "name": "Norwood Memorial Airport",
@@ -7963,7 +7963,7 @@
         "priceDate": "17-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KOXR": {
     "name": "Oxnard Airport",
@@ -7989,7 +7989,7 @@
         "priceDate": "17-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KPAH": {
     "name": "Barkley Regional Airport",
@@ -8003,10 +8003,10 @@
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "16-Dec-2026"
+        "priceDate": "22-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KPAO": {
     "name": "Palo Alto Airport",
@@ -8032,7 +8032,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KPBG": {
     "name": "Plattsburgh International Airport",
@@ -8041,15 +8041,15 @@
     "fbos": [
       {
         "name": "Avflight Plattsburgh",
-        "jetA": 8.8,
+        "jetA": 8.55,
         "hundredLL": 8.35,
         "jetASelfServe": 8.2,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KPBI": {
     "name": "Palm Beach International Airport",
@@ -8128,7 +8128,7 @@
         "priceDate": "17-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KPDK": {
     "name": "Dekalb-Peachtree Airport",
@@ -8142,25 +8142,25 @@
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "18-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "Signature Aviation",
-        "jetA": 8.48,
+        "jetA": 8.12,
         "hundredLL": 10.19,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "Aero Center Atlanta",
-        "jetA": 8.75,
+        "jetA": 8.6,
         "hundredLL": 9.7,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "21-Dec-2026"
       },
       {
         "name": "Elliott Aviation",
@@ -8208,7 +8208,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KPDT": {
     "name": "Eastern Oregon Regional Airport at Pendleton",
@@ -8225,7 +8225,7 @@
         "priceDate": "08-Oct-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KPDX": {
     "name": "Portland International Airport",
@@ -8234,15 +8234,15 @@
     "fbos": [
       {
         "name": "Atlantic Aviation",
-        "jetA": 9.72,
+        "jetA": 9.05,
         "hundredLL": 9.59,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "18-Dec-2026"
+        "priceDate": "23-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KPGA": {
     "name": "Page Municipal Airport",
@@ -10007,12 +10007,12 @@
     "fbos": [
       {
         "name": "Kansas Jet Center",
-        "jetA": 7.1,
+        "jetA": 6.95,
         "hundredLL": 7.28,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "16-Dec-2026"
+        "priceDate": "22-Dec-2026"
       },
       {
         "name": "Heartland Aviation Inc",
@@ -10024,7 +10024,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMHV": {
     "name": "Mojave Air & Space Port/Rutan Field",
@@ -10041,7 +10041,7 @@
         "priceDate": "14-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMLU": {
     "name": "Monroe Regional Airport",
@@ -10051,11 +10051,11 @@
       {
         "name": "Avflight Monroe",
         "jetA": 7.13,
-        "hundredLL": 8.13,
-        "jetASelfServe": 6.62,
+        "hundredLL": 7.08,
+        "jetASelfServe": 5.61,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "22-Dec-2026"
       },
       {
         "name": "DaveAir, LLC",
@@ -10067,7 +10067,7 @@
         "priceDate": "17-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMMU": {
     "name": "Morristown Municipal Airport",
@@ -10081,19 +10081,19 @@
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "18-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "Signature Aviation",
-        "jetA": 8.24,
+        "jetA": 7.84,
         "hundredLL": 8.77,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMMV": {
     "name": "Mc Minnville Municipal Airport",
@@ -10128,7 +10128,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMOB": {
     "name": "Mobile Regional Airport",
@@ -10137,15 +10137,15 @@
     "fbos": [
       {
         "name": "Signature Aviation",
-        "jetA": 8.4,
+        "jetA": 8.05,
         "hundredLL": 8.05,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KSJT": {
     "name": "San Angelo Regional Airport/Mathis Field",
@@ -12332,15 +12332,15 @@
     "fbos": [
       {
         "name": "Signature Aviation",
-        "jetA": 7.99,
+        "jetA": 7.6,
         "hundredLL": 8.99,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KSHV": {
     "name": "Shreveport Regional Airport",
@@ -12391,7 +12391,7 @@
         "priceDate": "08-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KABE": {
     "name": "Lehigh Valley International Airport",
@@ -13896,7 +13896,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLAX": {
     "name": "Los Angeles International Airport",
@@ -13906,23 +13906,23 @@
       {
         "name": "Atlantic Aviation",
         "jetA": 14.18,
-        "hundredLL": 13,
+        "hundredLL": 11.78,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "18-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "Signature Aviation",
         "jetA": 14.94,
-        "hundredLL": 12.76,
+        "hundredLL": 11.96,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLBB": {
     "name": "Lubbock Preston Smith International Airport",
@@ -13931,15 +13931,15 @@
     "fbos": [
       {
         "name": "Million Air Lubbock",
-        "jetA": 6.9,
+        "jetA": 6.75,
         "hundredLL": 8.09,
         "jetASelfServe": 5.37,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLBL": {
     "name": "Liberal Mid-America Regional Airport",
@@ -13956,7 +13956,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLBX": {
     "name": "Texas Gulf Coast Regional Airport",
@@ -13965,7 +13965,7 @@
     "fbos": [
       {
         "name": "Texas Gulf Coast Regional Airport (FBO)",
-        "jetA": 4.79,
+        "jetA": 4.63,
         "hundredLL": 5.54,
         "jetASelfServe": 5.14,
         "hundredLLSelfServe": null,
@@ -13973,7 +13973,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLCH": {
     "name": "Lake Charles Regional Airport",
@@ -13982,15 +13982,15 @@
     "fbos": [
       {
         "name": "Freeman Jet Center",
-        "jetA": 6.83,
-        "hundredLL": 7.6,
-        "jetASelfServe": 5.13,
+        "jetA": 6.67,
+        "hundredLL": 7.5,
+        "jetASelfServe": 5.03,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLVM": {
     "name": "Mission Field Airport",
@@ -14007,7 +14007,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLWB": {
     "name": "Greenbrier Valley Airport",
@@ -14024,7 +14024,7 @@
         "priceDate": "14-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KLWS": {
     "name": "Lewiston/Nez Perce County Airport",
@@ -14033,15 +14033,15 @@
     "fbos": [
       {
         "name": "Hillcrest Aircraft",
-        "jetA": 7.25,
+        "jetA": 6.5,
         "hundredLL": 7.95,
         "jetASelfServe": 7.45,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "11-Dec-2026"
+        "priceDate": "22-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMCN": {
     "name": "Middle Georgia Regional Airport",
@@ -14050,15 +14050,15 @@
     "fbos": [
       {
         "name": "HighNote Aviation",
-        "jetA": 6.79,
-        "hundredLL": 6.5,
-        "jetASelfServe": 6,
+        "jetA": 6.59,
+        "hundredLL": 6.3,
+        "jetASelfServe": 5.8,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMCO": {
     "name": "Orlando International Airport",
@@ -14067,24 +14067,24 @@
     "fbos": [
       {
         "name": "Atlantic Aviation",
-        "jetA": 8.74,
+        "jetA": 8.58,
         "hundredLL": 9.93,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "18-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "Signature Aviation",
-        "jetA": 8.99,
+        "jetA": 8.71,
         "hundredLL": 8.73,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMDT": {
     "name": "Harrisburg International Airport",
@@ -14098,10 +14098,10 @@
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMFE": {
     "name": "Mc Allen International Airport",
@@ -14118,7 +14118,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMFR": {
     "name": "Rogue Valley International/Medford Airport",
@@ -14129,13 +14129,13 @@
         "name": "Million Air Medford",
         "jetA": 8.37,
         "hundredLL": null,
-        "jetASelfServe": 6.19,
+        "jetASelfServe": 6.1,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMKE": {
     "name": "General Mitchell International Airport",
@@ -14144,25 +14144,25 @@
     "fbos": [
       {
         "name": "Signature Aviation",
-        "jetA": 6.21,
+        "jetA": 5.6,
         "hundredLL": 7.54,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "Avflight Milwaukee",
-        "jetA": 6.02,
-        "hundredLL": 6,
+        "jetA": 5.86,
+        "hundredLL": 7.35,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       },
       {
         "name": "Jet Aviation",
-        "jetA": 5.01,
+        "jetA": 4.84,
         "hundredLL": 7.38,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
@@ -14170,7 +14170,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMLI": {
     "name": "Quad Cities International Airport",
@@ -14179,7 +14179,7 @@
     "fbos": [
       {
         "name": "Elliott Aviation",
-        "jetA": 7.33,
+        "jetA": 6.91,
         "hundredLL": 8.5,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
@@ -14196,7 +14196,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMSL": {
     "name": "Northwest Alabama Regional Airport",
@@ -14210,10 +14210,10 @@
         "jetASelfServe": 6.9,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMTH": {
     "name": "The Florida Keys Marathon International Airport",
@@ -14222,15 +14222,15 @@
     "fbos": [
       {
         "name": "Million Air Florida Keys",
-        "jetA": 10.14,
-        "hundredLL": 9.78,
-        "jetASelfServe": 9.28,
+        "jetA": 9.98,
+        "hundredLL": 9.98,
+        "jetASelfServe": 9.18,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMTN": {
     "name": "Martin State Airport",
@@ -14247,7 +14247,7 @@
         "priceDate": "17-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KMWH": {
     "name": "Grant County International Airport",
@@ -14256,15 +14256,15 @@
     "fbos": [
       {
         "name": "Million Air Moses Lake",
-        "jetA": 8.27,
-        "hundredLL": 7.21,
+        "jetA": 7.86,
+        "hundredLL": 7.1,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KNQA": {
     "name": "Millington/Memphis Airport",
@@ -14290,7 +14290,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KNYL": {
     "name": "Yuma Marine Corps Air Station/Yuma International Airport",
@@ -14299,15 +14299,15 @@
     "fbos": [
       {
         "name": "Million Air Yuma",
-        "jetA": 7.42,
-        "hundredLL": 7.99,
-        "jetASelfServe": 6.82,
-        "hundredLLSelfServe": 5.64,
+        "jetA": 7.05,
+        "hundredLL": 7.9,
+        "jetASelfServe": 6.45,
+        "hundredLLSelfServe": 5.55,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KOAK": {
     "name": "Oakland San Francisco Bay Airport",
@@ -14316,7 +14316,7 @@
     "fbos": [
       {
         "name": "KaiserAir, Inc.",
-        "jetA": 7.41,
+        "jetA": 6.99,
         "hundredLL": 8.44,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
@@ -14325,15 +14325,15 @@
       },
       {
         "name": "Signature Aviation",
-        "jetA": 8.84,
+        "jetA": 8.04,
         "hundredLL": 8.45,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KONT": {
     "name": "Ontario International Airport",
@@ -14342,15 +14342,15 @@
     "fbos": [
       {
         "name": "Guardian Jet Center",
-        "jetA": 7.86,
+        "jetA": 7.5,
         "hundredLL": 9.79,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KOPF": {
     "name": "Miami-Opa Locka Executive Airport",
@@ -14364,11 +14364,11 @@
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "18-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "JHSF Private Aviation Terminal",
-        "jetA": 5.8,
+        "jetA": 5.65,
         "hundredLL": 9.8,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
@@ -14377,12 +14377,12 @@
       },
       {
         "name": "Signature Aviation",
-        "jetA": 8.45,
+        "jetA": 8.07,
         "hundredLL": 10.99,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "17-Dec-2026"
+        "priceDate": "23-Dec-2026"
       },
       {
         "name": "Jet Aviation",
@@ -14395,12 +14395,12 @@
       },
       {
         "name": "Fontainebleau Aviation",
-        "jetA": 9.14,
-        "hundredLL": 10.03,
+        "jetA": 8.89,
+        "hundredLL": 9.83,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
-        "priceDate": "15-Dec-2026"
+        "priceDate": "22-Dec-2026"
       },
       {
         "name": "Prime Appearance",
@@ -14412,7 +14412,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KOQU": {
     "name": "Quonset State Airport",
@@ -14421,7 +14421,7 @@
     "fbos": [
       {
         "name": "FlightLevel Rhode Island",
-        "jetA": 8.9,
+        "jetA": 8.59,
         "hundredLL": 7.96,
         "jetASelfServe": null,
         "hundredLLSelfServe": null,
@@ -14429,7 +14429,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KPAE": {
     "name": "Seattle Paine Field International Airport",
@@ -14438,15 +14438,15 @@
     "fbos": [
       {
         "name": "Propeller Aero Services FBO",
-        "jetA": 8.75,
-        "hundredLL": 9.5,
-        "jetASelfServe": 9,
+        "jetA": 8.5,
+        "hundredLL": 9.25,
+        "jetASelfServe": 8.25,
         "hundredLLSelfServe": null,
         "serviceType": "FS",
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KPHX": {
     "name": "Phoenix Sky Harbor International Airport",
@@ -15355,7 +15355,7 @@
         "priceDate": null
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "KDLS": {
     "name": "Columbia Gorge Regional/The Dalles Municipal Airport",
@@ -15375,13 +15375,13 @@
     "updated": "2026-12-21"
   },
   "_meta": {
-    "lastUpdated": "2026-12-22",
-    "lastUpdatedISO": "2026-12-22T14:06:59.248Z",
+    "lastUpdated": "2026-12-23",
+    "lastUpdatedISO": "2026-12-23T13:48:43.334Z",
     "source": "airnav.com",
     "totalAirports": 645,
     "totalFBOs": 1135,
     "fbosWithPrices": 838,
     "errors": 0,
-    "thisRunNew": 279
+    "thisRunNew": 233
   }
 }
